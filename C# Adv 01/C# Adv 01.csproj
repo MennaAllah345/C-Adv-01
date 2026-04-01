@@ -43,6 +43,19 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Animal.cs" />
+    <Compile Include="AnimalShelter.cs" />
+    <Compile Include="cat.cs" />
+    <Compile Include="Container.cs" />
+    <Compile Include="IConsumer.cs" />
+    <Compile Include="IDisposableExample.cs" />
+    <Compile Include="Multiple constraints.cs" />
+    <Compile Include="SafeList.cs" />
+    <Compile Include="structExample.cs" />
+    <Compile Include="classExample2.cs" />
+    <Compile Include="IRepository.cs" />
+    <Compile Include="NewClass.cs" />
+    <Compile Include="Pair.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
